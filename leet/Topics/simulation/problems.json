@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-06T07:31:46.541Z",
+  "problems": [
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "leet/0412-fizz-buzz/",
+      "readmePath": "leet/0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "leet/0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "7bc5f48fc0359776f9bcb3fd323f8749c6a5c281",
+          "lastSyncedAt": "2026-12-06T07:31:46.541Z"
+        }
+      ]
+    }
+  ]
+}
